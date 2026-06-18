@@ -1,0 +1,1534 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300&family=Poppins:wght@200&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+   font-family: 'Poppins', sans-serif;
+   
+}
+body{
+    width:100%;
+    height:100%;
+    background:#222f3e ;
+    overflow-x: hidden;
+
+
+
+}
+
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+
+
+.portfolio{
+    padding:8px;
+    margin-left:12px;
+    color:#FFF8E7;
+    margin-top:10px;
+    font-size:2vw;
+    font-weight:bolder;
+
+}
+#home-page{
+    margin-top:110px;
+    width:70vw;
+    margin-left:190px;
+    bottom:50px;
+    height:75vh;
+    background-image: url("/images/background.jpg");
+}
+
+.ul{
+    list-style-type: none;
+    display:flex;
+    flex-direction: row;
+    padding:10px;
+    color:white;
+
+
+}
+
+.list{
+    color:#FFF8E7;
+    text-decoration: none;
+    padding:8px;
+    cursor:pointer;
+    font-size: 1.5vw;
+    margin-right:50px;
+    font-weight: bold;
+
+}
+.list:hover{
+    color:#273c75;
+    transition: 2s ease-in-out;
+    font-weight:bold;
+}
+.svgi{
+    width:2.5vw;
+    height:3.5vh;
+    margin-right:-2px;
+}
+.bars{
+    margin-right:9px;
+    display:none;
+}
+.active{
+    display:block;
+}
+.xmark{
+    display:none;
+}
+
+.para{
+    display:flex;
+     justify-content: space-between;
+}
+.img1{
+    margin-top:10%;
+    margin-right:100px;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    animation-duration:5s;
+    animation-name:slideright;
+}
+.name{
+    display:block;
+    font-size: 30px;
+    margin-left:50px;
+    margin-top:10%;
+    color:white;
+    background:none;
+    animation-duration:5s;
+    animation-name:slidetop;
+   
+}
+
+@keyframes slidetop {
+    from{
+        margin-top:-15%;
+    }
+    to{
+        margin-top:10%;
+    }
+    
+}
+@keyframes slideright{
+    from{
+        margin-right:-60%;
+
+    }
+    to{
+        margin-right:10%;
+    }
+}
+@keyframes slideleft{
+    from{
+        margin-left:-60%;
+
+    }
+    to{
+        margin-left:30%;
+    }
+}
+@keyframes slidebottom{
+    from{
+        margin-bottom:-60%;
+
+    }
+    to{
+        margin-bottom:30%;
+    }
+}
+
+.edu{
+    margin-top:30px;
+    margin-left:25vw;
+    color:white;
+    background: none;
+    padding:10px;
+    font-size: 1.7vw;
+    animation-duration: 5s;
+    animation-name:slideleft;
+    
+}
+.tech-skill{
+    margin-top:20px;
+    margin-bottom:25px;
+    font-size: 1.7vw;
+    margin-left:25vw;
+    color:white;
+    background: none;
+    padding:10px;
+    animation-duration:5s;
+    animation-name:slideleft;
+}
+
+.para1{
+    margin-left:-40px;
+    margin-top:10px;
+     background:none ;
+     font-size:1.2vw;
+     font-weight:bold;
+
+}
+.academic-container{
+    background: none;
+    margin-left:23vw;
+    margin-top:-40px;
+    animation-duration: 5s;
+    animation-name:slideleft;
+
+}
+.qualification{
+    margin-top:80px;
+    background: none;
+
+
+}
+.container{
+    width:35vw;
+    height:4.2vh;
+    background:#CAD3C8;
+    border-radius:20px;
+    margin-left:-40px;
+    margin-top:10px;
+
+}
+.engg{
+    width:74.7%;
+    height:25px;
+    padding-right:7px;
+    background:#6D214F;
+    border-radius:20px;
+    text-align: right;
+    color:white;
+    font-size:13px;
+}
+.hsc{
+    width:81.7%;
+    height:25px;
+    padding-right:7px;
+    background:#6D214F;
+    border-radius:20px;
+    text-align: right;
+    color:white;
+    font-size:13px;
+
+}
+.sslc{
+    width:80.8%;
+    height:25px;
+    padding-right:7px;
+    background:#6D214F;
+    border-radius:20px;
+    text-align: right;
+    color:white;
+    font-size:13px;
+
+}
+.img2{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    margin-left:65%;
+    margin-top:-15%;
+}
+#academic{
+    background-image: url("/images/education1.jpg");
+    background-size:cover;
+    height:85vh;
+   width:70vw;
+   margin-left:190px;
+}
+#skill{
+    background-image: url("/images/skills1.jpg");
+    background-size:cover;
+    height:85vh;
+   width:70vw;
+   margin-top:100px;
+   margin-left:190px;
+   
+}
+.para2{
+    margin-left: 18vw;
+    font-size:1.2vw;
+    margin-top:7px;
+    margin-bottom:-5px;
+    color:white;
+}
+.container1{
+    width:35vw;
+    height:3.4vh;
+    background:#CAD3C8;
+    border-radius:20px;
+    margin-left: 18vw;
+    margin-top:10px;
+
+}
+.skill-container{
+    margin-top:-40px;
+    margin-left:1vw;
+}
+.html,.css,.js,.react,.bootstrap,.git{
+    height:20px;
+    padding-right:7px;
+    background:#6D214F;
+    border-radius:20px;
+    text-align: right;
+    color:white;
+}
+.html{
+    width:80%;
+}
+.css{
+    width:80%;
+}
+.js{
+    width:70%;
+}
+.react{
+    width:55%;
+}
+.bootstrap{
+    width:60%;
+}
+.git{
+    width:75%;
+}
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1;
+    background:#01a3a4;
+}
+.background2{
+    width:100%;
+    height:100px;
+    background:#222f3e;
+    
+}.p1{
+    width:200px;
+    height:200px;
+}
+
+
+#project{
+    margin-top:195px;
+    
+   
+}
+.background3{
+    width:90%;
+    height:160px;
+    margin-top:-100px;
+    background:#222f3e;
+}
+.background-project{
+    width:100%;
+    height:950px;
+    background:#222f3e;
+    position:relative;
+}
+.project-container{
+    display:grid;
+    grid-template-columns: 9fr 9fr 5fr;
+    margin-left:8vw;
+    margin-top:-30px;
+}
+.project1{
+    width:200px;
+    height:290px;
+    border:1px solid white;
+    cursor:pointer;
+}
+
+
+
+.project2{
+    border:1px solid white;
+    width:200px;
+    height:290px;
+
+}
+.project3{
+    border:1px solid white;
+    width:200px;
+    height:290px;
+
+}
+.project4{
+    border:1px solid white;
+    width:200px;
+    height:290px;
+
+    margin-top:35px;
+}
+.project5{
+    border:1px solid white;
+    width:200px;
+    height:290px;
+
+    margin-top:35px;
+
+}
+.project6{
+    border:1px solid white;
+    width:200px;
+    height:290px;
+
+    margin-top:35px;
+
+}
+.todo{
+    text-align: center;
+    font-size:15px;
+    margin-top:-1px;
+    margin-bottom:15px;
+    color:white;
+}
+.link{
+    text-decoration: none;
+    margin-left:70px;
+    padding:10px;
+    width:100px;
+    height:20px;
+    margin-bottom:3px;
+    border-radius:7px;
+    border:none;
+    background-color:#25CCF7;
+    color:white;
+    cursor:pointer;
+}
+.contact-background{
+    width: 70vw;
+    height:65vh;
+    background:url("/images/background.jpg");
+    position:absolute;
+    margin-top:-490px;
+    margin-left:170px;
+}
+.mycontact{
+    position: absolute;
+    margin-top:50px;
+    color:white;
+    margin-left:6vw;
+    font-size: 1.3vw;
+    padding:10px;
+    line-height: 45px;
+    letter-spacing: 1.5px;
+}
+#contact{
+    margin-top:640px;
+}
+
+svg{
+    width:20px;
+    height:20px;
+    margin-top:10px;
+    margin-right:10px;
+}
+.name1{
+    display:flex;
+}
+.email{
+    display:flex;
+}
+.phone{
+    display:flex;
+}
+.form{
+    position: absolute;
+    margin-top:50px;
+    margin-left:36vw;
+   
+
+}
+.form-input{
+    display:flex;
+    flex-direction:column;
+}
+input{
+    width:26vw;
+    padding:10px;
+    margin-bottom:15px;
+}
+textarea{
+    width:26vw;
+    padding:10px;
+    height:80px;
+    margin-bottom:15px;
+
+}
+.submit{
+    width:10vw;
+    padding:6px;
+    margin-left:9vw;
+    border-radius:5px;
+    border:none;
+    background: #222f3e;
+    color:white;
+    cursor:pointer;
+}
+.submit:hover{
+    transition: 3s ease;
+    opacity:0.8;
+    background:#f9ca24;
+    color:#222f3e;
+    font-weight: bold;
+
+    
+}
+.footer{
+    margin-top:-50px;
+    width:100%;
+    height:60px;
+    background-color:#01a3a4;
+}
+.back{
+    margin-left:88%;
+    margin-top: 14px;
+    padding:8px;
+    border:none;
+    border-radius:5px;
+    background: #222f3e;
+    color:white;
+    cursor:pointer;
+    text-decoration: none;
+    position:absolute;
+    font-size:12px;
+}
+.back:hover{
+    transition: 3s ease;
+    opacity:0.8;
+    background:#f9ca24;
+    color:#222f3e;
+    font-weight: bold;
+    
+}
+::-webkit-scrollbar{
+    width:10px;
+    background:white;
+}
+::-webkit-scrollbar-track{
+    box-shadow: inset 0 0 25px black;
+    border-radius:25px;
+}
+::-webkit-scrollbar-thumb{
+   background:#FFF8E7;
+   border-radius:25px;
+}
+
+
+@media screen and (max-width:1100px){
+    #home-page{
+        margin-left:130px;
+    }
+    #academic{
+        margin-left:130px;
+
+    }
+    #skill{
+        margin-left:130px;
+
+    }
+    .back{
+        margin-left:83vw;
+    }
+    .project2,.project5{
+        margin-left:-50px;
+    }
+    .project3,.project6{
+        margin-left:-50px;
+    }
+}
+@media screen and (max-width: 1000px) {
+     body{
+        overflow-x: hidden;
+     }
+   .project-container{
+    display:grid;
+    grid-template-columns: 2fr 4fr;
+   }
+   .project1,.project2,.project3,.project4,.project5,.project6{
+    border:none;
+   }
+   .project2{
+    margin-left:70px;
+
+   }
+   .project3{
+    margin-top:33px;
+    margin-left:10px;
+   }
+   .project4{
+    margin-left:70px;
+
+   }
+   .project5{
+    margin-left:10px;
+
+   }
+   .project6{
+    margin-left:70px;
+
+   }
+  
+    .footer{
+        width:99.8%;
+     }
+     .back{
+        margin-left:40vw;
+     }
+     .contact-background{
+        margin-left:120px;
+     }
+   
+  
+}
+
+@media  screen and (max-width: 769px) {
+    body{
+        overflow-x: hidden;
+      }
+        .ul{
+            display:flex;
+            flex-direction:column;
+            margin-right:950px;
+            margin-top:25px;
+
+        
+        }
+        
+        .list{
+            padding:8px;
+           margin-left:25px;
+           margin-top:-29px;
+           font-size:19px;
+           display:none;
+
+        }
+        .svgi{
+            width:22px;
+            display:none;
+          
+        }
+        .portfolio{
+            font-size:14px;
+        }
+        .activelist{
+            display:block;
+        }
+        #home-page{
+            margin-top:80px;
+            width:80vw;
+            height:450px;
+            margin-left:79px;
+        }
+        .para{
+            display:flex;
+            flex-direction:column;
+           
+        }
+       
+       
+        
+        #academic{
+            margin-top:100px;
+            width:80vw;
+    
+            height:500px;
+            margin-left:79px;
+    
+        }
+        .para1{
+            font-size: 12px;
+        }
+        .edu{
+            font-size:12px;
+            margin-left:30vw;
+            color:#222f3e;
+        }
+        .container{
+            width:50vw;
+        }
+        #skill{
+            margin-left:79px;
+            margin-top:100px;
+            width:80vw;
+    
+            height:550px;
+    
+    
+    
+        }
+        .skill-container{
+            width:390px;
+            margin-top:-3px;
+            margin-left:-7vw;
+    
+        }
+        .container1{
+            width:50vw;
+        }
+        .tech-skill{
+            margin-left:26vw;
+            font-size:14px;
+        }
+        .para2{
+            
+            font-size:14px;
+        }
+        #project{
+            margin-top:190px;
+        }
+        .project-container{
+            display:flex;
+            flex-direction:column;
+            margin-left:30vw;
+        }
+        .project2,.project4,.project6{
+           margin-left:2px;
+           margin-top:18px;
+
+           
+        }
+        .project4{
+            margin-left:8px;
+        }
+        .project6{
+            margin-left:8px;
+
+        }
+        .todo{
+            text-align:center;
+        }
+       
+        .project1,.project2,.project3,.project4,.project5,.project6{
+            width:200px;
+            border:1px solid white;
+            cursor:pointer;
+
+        
+        }
+       
+       
+        .name{
+            font-size:18px;
+            margin-left:28vw;
+           
+           
+        }
+        
+
+        #contact{
+            width:150vw;
+            margin-top:90px;
+        }
+        .contact-background{
+            margin-top:40px;
+            margin-left:70px;
+            width:80vw;
+            height:530px;
+        }
+        .mycontact{
+            margin-top:15px;
+            margin-left:20px;
+            font-size:11px;
+        }
+        .form{
+            margin-top:230px;
+            margin-left:20px;
+    
+        }
+        input{
+            width:60vw;
+        }
+        textarea{
+            width:60vw;
+    
+        }
+        .submit{
+            width:80px;
+            margin-left:200px;
+        }
+        .footer{
+            margin-top:690px;
+            width:130%;
+        }
+        .back{
+            margin-left:40vw;
+        }
+        .img1{
+            margin-top:5vw;
+            margin-left:20vw;
+            width:250px;
+            height:250px;
+        }
+        .navbar{
+            width:100%;
+            top:0;
+            position:fixed;
+         
+            z-index: 1;
+        
+        }
+        .bars{
+            margin-left:74vw;
+            margin-top:-17px;
+            display:block;
+            position: fixed;
+            cursor:pointer;
+        }
+        .barsactive{
+            display:none;
+        }
+        .xmark{
+            margin-left:74vw;
+            margin-top:-17px;
+            display:none;
+            position:fixed;
+            cursor:pointer;
+        }
+        .xmarkactive{
+            display:block;
+        }
+
+    
+}
+@media screen and (max-width:610px){
+    .bars{
+        margin-left:420px;
+    }
+    .xmark{
+        margin-left:420px;
+    }
+    .submit{
+        margin-left:25vw;
+    }
+}
+@media screen and (max-width:579px){
+    .bars{
+        margin-left:65vw;
+    }
+    .xmark{
+        margin-left:65vw;
+    }
+}
+@media  screen and (max-width: 500px) {
+    body{
+        overflow-x: hidden;
+      }
+        .ul{
+            display:flex;
+            flex-direction:column;
+            margin-right:950px;
+            margin-top:25px;
+        
+        }
+        .list{
+            padding:8px;
+           margin-left:25px;
+           margin-top:-29px;
+           font-size:19px;
+           display:none;
+        }
+        .svgi{
+            width:22px;
+            display:none;
+          
+        }
+        .portfolio{
+            font-size:14px;
+        }
+        .activelist{
+            display:block;
+        }
+        #home-page{
+            margin-top:80px;
+            width:80vw;
+            height:450px;
+            margin-left:46px;
+        }
+        .para{
+            display:flex;
+            flex-direction:column;
+            margin-left:-8vw;
+        }
+        #academic{
+            margin-top:100px;
+            width:80vw;
+    
+            height:500px;
+            margin-left:46px;
+    
+        }
+        .para1{
+            font-size: 12px;
+        }
+        .edu{
+            font-size:12px;
+            margin-left:40px;
+            color:#222f3e
+        }
+        .container{
+            width:200px;
+        }
+        #skill{
+            margin-left:46px;
+            margin-top:100px;
+            width:80vw;
+    
+            height:550px;
+    
+    
+    
+        }
+        .skill-container{
+            width:390px;
+            margin-top:-3px;
+            margin-left:-7vw;
+    
+        }
+        .container1{
+            width:200px;
+        }
+        .tech-skill{
+            margin-left:65px;
+            font-size:14px;
+        }
+        .para2{
+            
+            font-size:14px;
+        }
+        #project{
+            margin-top:190px;
+        }
+        .project-container{
+            display:flex;
+            flex-direction:column;
+            margin-left:149px;
+        }
+        .project1,.project2,.project3,.project4,.project5,.project6{
+            border:1px solid white;
+        }
+        .name{
+            font-size:18px;
+            margin-left:28vw;
+    
+        }
+        #contact{
+            width:150vw;
+            margin-top:90px;
+        }
+        .contact-background{
+            margin-top:40px;
+            margin-left:40px;
+            width:80vw;
+            height:530px;
+        }
+        .mycontact{
+            margin-top:15px;
+            margin-left:20px;
+            font-size:11px;
+        }
+        .form{
+            margin-top:230px;
+            margin-left:20px;
+    
+        }
+        input{
+            width:60vw;
+        }
+        textarea{
+            width:60vw;
+    
+        }
+        .submit{
+            width:80px;
+            margin-left:25vw;
+        }
+        .footer{
+            margin-top:690px;
+            width:130%;
+        }
+        .back{
+            margin-left:170px;
+        }
+        .img1{
+            margin-top:24vw;
+            margin-left:17vw;
+            width:200px;
+            height:200px;
+        }
+        .navbar{
+            width:100%;
+            top:0;
+            position:fixed;
+         
+            z-index: 1;
+        
+        }
+        .bars{
+            margin-left:65vw;
+            margin-top:-17px;
+            display:block;
+            position: fixed;
+        }
+        .barsactive{
+            display:none;
+        }
+        .xmark{
+            margin-left:65vw;
+            margin-top:-17px;
+            display:none;
+            position:fixed;
+        }
+        .xmarkactive{
+            display:block;
+        }
+
+    
+}
+
+@media  screen and (max-width: 426px) {
+    body{
+        overflow-x: hidden;
+      }
+        .ul{
+            display:flex;
+            flex-direction:column;
+            margin-right:950px;
+            margin-top:25px;
+        
+        }
+        .list{
+            padding:8px;
+           margin-left:25px;
+           margin-top:-29px;
+           font-size:19px;
+           display:none;
+        }
+        .svgi{
+            width:22px;
+            display:none;
+          
+        }
+        .portfolio{
+            font-size:14px;
+        }
+        .activelist{
+            display:block;
+        }
+        #home-page{
+            margin-top:80px;
+            width:80vw;
+            height:450px;
+            margin-left:43px;
+        }
+        .para{
+            display:flex;
+            flex-direction:column;
+            margin-left:-8vw;
+        }
+        #academic{
+            margin-top:100px;
+            width:80vw;
+    
+            height:500px;
+            margin-left:43px;
+    
+        }
+        .para1{
+            font-size: 12px;
+        }
+        .edu{
+            font-size:12px;
+            margin-left:40px;
+            color:#222f3e
+        }
+        .container{
+            width:200px;
+        }
+        #skill{
+            margin-left:43px;
+            margin-top:100px;
+            width:80vw;
+    
+            height:550px;
+    
+    
+    
+        }
+        .skill-container{
+            width:390px;
+            margin-top:-3px;
+            margin-left:-7vw;
+    
+        }
+        .container1{
+            width:200px;
+        }
+        .tech-skill{
+            margin-left:65px;
+            font-size:14px;
+        }
+        .para2{
+            
+            font-size:14px;
+        }
+        #project{
+            margin-top:190px;
+        }
+        .project-container{
+            display:flex;
+            flex-direction:column;
+            margin-left:110px;
+        }
+        .project1,.project2,.project3,.project4,.project5,.project6{
+            border:1px solid white;
+        }
+        .name{
+            font-size:18px;
+            margin-left:28vw;
+    
+        }
+        #contact{
+            width:150vw;
+            margin-top:90px;
+        }
+        .contact-background{
+            margin-top:40px;
+            margin-left:43px;
+            width:80vw;
+            height:530px;
+        }
+        .mycontact{
+            margin-top:15px;
+            margin-left:20px;
+            font-size:11px;
+        }
+        .form{
+            margin-top:230px;
+            margin-left:20px;
+    
+        }
+        input{
+            width:60vw;
+        }
+        textarea{
+            width:60vw;
+    
+        }
+        .submit{
+            width:80px;
+            margin-left:90px;
+        }
+        .footer{
+            margin-top:690px;
+            width:130%;
+        }
+        .back{
+            margin-left:150px;
+        }
+        .img1{
+            margin-top:24vw;
+            margin-left:17vw;
+            width:200px;
+            height:200px;
+        }
+        .navbar{
+            width:100%;
+            top:0;
+            position:fixed;
+         
+            z-index: 1;
+        
+        }
+        .bars{
+            margin-left:55vw;
+            margin-top:-17px;
+            display:block;
+            position: fixed;
+        }
+        .barsactive{
+            display:none;
+        }
+        .xmark{
+            margin-left:55vw;
+            margin-top:-17px;
+            display:none;
+            position:fixed;
+        }
+        .xmarkactive{
+            display:block;
+        }
+
+    
+}  
+@media  screen and (max-width: 376px){
+    body{
+        overflow-x: hidden;
+      }
+        .ul{
+            display:flex;
+            flex-direction:column;
+            margin-right:950px;
+            margin-top:25px;
+        
+        }
+        .list{
+            padding:8px;
+           margin-left:25px;
+           margin-top:-29px;
+           font-size:19px;
+           display:none;
+        }
+        .svgi{
+            width:22px;
+            display:none;
+          
+        }
+        .portfolio{
+            font-size:14px;
+        }
+        .activelist{
+            display:block;
+        }
+        #home-page{
+            margin-top:80px;
+            width:80vw;
+            height:450px;
+            margin-left:33px;
+        }
+        .para{
+            display:flex;
+            flex-direction:column;
+            margin-left:-8vw;
+        }
+        #academic{
+            margin-top:100px;
+            width:80vw;
+    
+            height:500px;
+            margin-left:33px;
+    
+        }
+        .para1{
+            font-size: 12px;
+        }
+        .edu{
+            font-size:12px;
+            margin-left:40px;
+            color:#222f3e
+        }
+        .container{
+            width:200px;
+        }
+        #skill{
+            margin-left:33px;
+            margin-top:100px;
+            width:80vw;
+    
+            height:550px;
+    
+    
+    
+        }
+        .skill-container{
+            width:390px;
+            margin-top:-3px;
+            margin-left:-7vw;
+    
+        }
+        .container1{
+            width:200px;
+        }
+        .tech-skill{
+            margin-left:65px;
+            font-size:14px;
+        }
+        .para2{
+            
+            font-size:14px;
+        }
+        #project{
+            margin-top:190px;
+        }
+        .project-container{
+            display:flex;
+            flex-direction:column;
+            margin-left:73px;
+        }
+        .project1,.project2,.project3,.project4,.project5,.project6{
+            border: 1px solid white;
+        }
+        .todo{
+            text-align: center;
+            width:120%;
+        }
+        .name{
+            font-size:18px;
+            margin-left:28vw;
+    
+        }
+        #contact{
+            width:150vw;
+            margin-top:90px;
+        }
+        .contact-background{
+            margin-top:40px;
+            margin-left:33px;
+            width:80vw;
+            height:530px;
+        }
+        .mycontact{
+            margin-top:15px;
+            margin-left:20px;
+            font-size:11px;
+        }
+        .form{
+            margin-top:230px;
+            margin-left:20px;
+    
+        }
+        input{
+            width:60vw;
+        }
+        textarea{
+            width:60vw;
+    
+        }
+        .submit{
+            width:80px;
+            margin-left:90px;
+        }
+        .footer{
+            margin-top:690px;
+            width:130%;
+        }
+        .back{
+            margin-left:130px;
+        }
+        .img1{
+            margin-top:24vw;
+            margin-left:17vw;
+            width:200px;
+            height:200px;
+        }
+        .navbar{
+            width:100%;
+            top:0;
+            position:fixed;
+         
+            z-index: 1;
+        
+        }
+        .bars{
+            margin-left:45vw;
+            margin-top:-17px;
+            display:block;
+            position: fixed;
+        }
+        .barsactive{
+            display:none;
+        }
+        .xmark{
+            margin-left:45vw;
+            margin-top:-17px;
+            display:none;
+            position:fixed;
+        }
+        .xmarkactive{
+            display:block;
+        }
+
+
+}
+
+@media screen and (max-width: 321px) {
+
+  body{
+    overflow-x: hidden;
+  }
+    .ul{
+        display:flex;
+        flex-direction:column;
+        margin-right:950px;
+        margin-top:25px;
+    
+    }
+    .list{
+        padding:8px;
+       margin-left:25px;
+       margin-top:-29px;
+       font-size:19px;
+       display:none;
+    }
+    .svgi{
+        width:22px;
+        display:none;
+      
+    }
+    .portfolio{
+        font-size:14px;
+    }
+    .activelist{
+        display:block;
+    }
+    #home-page{
+        margin-top:80px;
+        width:80vw;
+        height:450px;
+        margin-left:30px;
+    }
+    .para{
+        display:flex;
+        flex-direction:column;
+        margin-left:-8vw;
+    }
+    #academic{
+        margin-top:100px;
+        width:80vw;
+
+        height:500px;
+        margin-left:30px;
+
+    }
+    .para1{
+        font-size: 12px;
+    }
+    .edu{
+        font-size:12px;
+        margin-left:40px;
+        color:#222f3e
+    }
+    .container{
+        width:200px;
+    }
+    #skill{
+        margin-left:30px;
+        margin-top:100px;
+        width:80vw;
+
+        height:550px;
+
+
+
+    }
+    .skill-container{
+        width:390px;
+        margin-top:-3px;
+        margin-left:-7vw;
+
+    }
+    .container1{
+        width:200px;
+    }
+    .tech-skill{
+        margin-left:65px;
+        font-size:14px;
+    }
+    .para2{
+        
+        font-size:14px;
+    }
+    #project{
+        margin-top:190px;
+    }
+    .project-container{
+        display:flex;
+        flex-direction:column;
+        margin-left:58px;
+    }
+    .project1,.project2,.project3,.project4,.project5,.project6{
+        border: 1px solid white;
+    }
+    .todo{
+        text-align: center;
+    }
+    .name{
+        font-size:18px;
+        margin-left:28vw;
+
+    }
+    #contact{
+        width:150vw;
+        margin-top:90px;
+    }
+    .contact-background{
+        margin-top:40px;
+        margin-left:30px;
+        width:80vw;
+        height:530px;
+    }
+    .mycontact{
+        margin-top:15px;
+        margin-left:20px;
+        font-size:11px;
+    }
+    .form{
+        margin-top:230px;
+        margin-left:20px;
+
+    }
+    input{
+        width:180px;
+    }
+    textarea{
+        width:180px;
+
+    }
+    .submit{
+        width:80px;
+        margin-left:70px;
+    }
+    .footer{
+        margin-top:690px;
+        width:130%;
+    }
+    .back{
+        margin-left:100px;
+    }
+    .img1{
+        margin-top:24vw;
+        margin-left:17vw;
+        width:200px;
+        height:200px;
+    }
+    .navbar{
+        width:100%;
+        top:0;
+        position:fixed;
+     
+        z-index: 1;
+    
+    }
+    .bars{
+        margin-left:45vw;
+        margin-top:-17px;
+        display:block;
+        position: fixed;
+    }
+    .barsactive{
+        display:none;
+    }
+    .xmark{
+        margin-left:45vw;
+        margin-top:-17px;
+        display:none;
+        position:fixed;
+    }
+    .xmarkactive{
+        display:block;
+    }
+
+}
