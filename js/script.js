@@ -1,9 +1,9 @@
-window.onresize=screen;
+/*window.onresize=screen;
 window.onload=screen;
 function screen(){
     myWidth=window.innerWidth;
     document.getElementById("size").innerHTML=myWidth;
-}
+}*/
 function scrollWin(x,y){
     window.scrollTo(x,y);
 }
